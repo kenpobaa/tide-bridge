@@ -16,7 +16,7 @@ Google Cloud Shell -> Local TCP Bridge -> WSS -> Linode VPS -> Rplant Pool
 
 Clone repository:
 
-    git clone https://github.com/USERNAME/REPOSITORY.git ~/tide-bridge
+    git clone https://github.com/kenpobaa/tide-bridge.git ~/tide-bridge
     cd ~/tide-bridge
     bash install.sh
 
